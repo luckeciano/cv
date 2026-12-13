@@ -42,7 +42,7 @@ order:
   # - [extracur, Extracurriculars]
 
 about: '\vspace{18pt} \small{
-    I am a professional with a mixed background in research and engineering. In recent years, my main work applied Deep Learning and Reinforcement Learning algorithms for real-world scenarios at scale. My research curiosity is to \textbf{develop agents that learn behaviors through interaction, in an efficient, generalist, and adaptive way}. I believe these agents emerge from \textbf{representation learning}, \textbf{world models}, and \textbf{intrinsically-motivated decision-making}. This motivates me to work in the intersection of (Model-Based) Reinforcement Learning, Probabilistic Modeling, and Foundation Models.
+    I am an AI research scientist working on decision-making problems, with a background spanning research and engineering. Over the past eight years, my portfolio has ranged from fundamental research in ML and RL to deploying real-world systems at scale. My research agenda investigates the design of \textbf{autonomous agents that learn continually and efficiently through interaction}, combining \textbf{representation learning}, \textbf{world modeling} and \textbf{intrinsically motivated decision-making}. To this end, I work at the intersection of model-based RL, Probabilistic Modeling and Foundation Models. Recently, I have focused on \textbf{RL for LLM post-training} and \textbf{Experimental Design for AI scientist agents}.
   }
 '
 
