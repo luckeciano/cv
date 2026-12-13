@@ -28,17 +28,17 @@ order:
   # - [news, News]
   - [education, Education]
   - [industry, Industry Experience]
-  - [skills, Relevant Technical Skills]
-  - [honors, Honors \& Awards]
   - [all_publications, Publications]
-  - [repos, Repositories]
-  # - [NEWPAGE, NEWPAGE]
-  - [talks, Invited Talks]
+  - [skills, Relevant Technical Skills]
   - [advising, Advising]
-  - [reviewing, Peer Review]
   - [service, Professional Activities]
+  - [teaching, Teaching]
+  - [reviewing, Peer Review]
+  - [talks, Invited Talks]
+  - [repos, Repositories]
+  - [honors, Honors \& Awards]
+  # - [NEWPAGE, NEWPAGE]
   - [other, Other Academic and Research Experiences]
-  # - [teaching, Teaching]
   # - [extracur, Extracurriculars]
 
 about: '\vspace{18pt} \small{
@@ -53,10 +53,6 @@ other:
       - "Worked on Soccer 3D strategy. Worked on build up the C++ base code team in the first year. Developed algorithms to Path Planning, Robot`s Active Vision and Positioning/Marking System." 
       - Taught fresh students in Software Engineering
       - Developed humanoid robot skills for RoboCup 3D Soccer Simulation environment, using Deep Reinforcement Learning, Imitation Learning, Meta-Learning and Evolution Strategies
-  - title: Teaching Assistant (Instructor)
-    dates: 2018
-    details:
-      - "Taught Deep Learning for graduate students in a course called CT-221: Neural Networks"
   - title: Software Engineering Research Group (ITA)
     dates: 2017
     details:
@@ -75,7 +71,7 @@ reviewing:
   - details: Conference on Neural Information Processing Systems (NeurIPS)
     year: 2022, 2023, 2024, 2025
   - details: Conference on Learning Representations (ICLR)
-    year: 2022*, 2023, 2024, 2025
+    year: 2022*, 2023, 2024, 2025, 2026
     sub_details: "(*Outstanding Reviewer)"
   - details: Conference on Autonomous Agents and Multiagent Systems (AAMAS)
     year: 2024
@@ -87,6 +83,12 @@ service:
   - details: Program Committee -- NeurIPS Foundation Models for Decision Making Workshop
     year: 2022, 2023
     url: https://sites.google.com/view/fmdm-neurips23/
+  - details: Organizing Committee -- ICAPS Workshop on LLMs for Planning
+    year: 2026
+    url: https://llmforplanning.github.io/ICAPS26/
+  - details: Organizing Committee -- ICML Workshop on Planning in the Era of LLMs (LM4Plan)
+    year: 2026
+    url: https://llmforplanning.github.io/ICML26/
 
 
 repos:
@@ -111,7 +113,7 @@ education:
   - school: University of Oxford
     location: Oxford, UK
     degree: PhD in Computer Science
-    dates: 2023 -- Dec 2026 (Expected)
+    dates: 2023 -- May 2027 (Expected)
     details:
       - "Reinforcement Learning, Probabilistic Modeling, and Large Language Models"
       - "Member of the \\href{https://oatml.cs.ox.ac.uk/}{Oxford Applied and Theoretical Machine Learning Group}"
@@ -203,7 +205,7 @@ skills:
   - title: Core Skills
     details: Artificial Intelligence (Deep Learning / Reinforcement Learning), Probablistic Modeling, Software Engineering, Optimization, Robotics
   - title: Research Areas
-    details: Reinforcement Learning (Offline RL, Meta-RL, Inverse RL), Representation Learning
+    details: Reinforcement Learning, Probabilistic Modeling, LLMs
   - title: Programming
     details: "Python, C/C++; C\\# (.NET), Bash, SQL, Java, MATLAB"
   - title: Frameworks
@@ -212,7 +214,37 @@ skills:
     details: Linux, Windows, MacOS
 
 
-# teaching:
+teaching:
+  - year: 2026
+    position: "Lecturer"
+    name: "Advanced Machine Learning Course - Reinforcement Learning Module"
+    details: "EPSRC CDT in Healthcare Data Science, University of Oxford (PhD level)"
+    semester: "Wi2026"
+    short: "AML"
+  - year: 2025
+    position: "Lecturer"
+    name: "Uncertainty in Deep Learning"
+    short: "UDL"
+    details: "5 hours of lectures in this postgraduate course, Department of Computer Science, University of Oxford"
+    semester: "Fa2025"
+  - year: 2025
+    position: "Teaching Assistant"
+    name: "Uncertainty in Deep Learning"
+    short: "UDL"
+    details: "University of Oxford"
+    semester: "Wi2025"
+  - year: 2024
+    position: "Teaching Assistant"
+    name: "Machine Learning"
+    short: "ML"
+    details: "University of Oxford"
+    semester: "Fa2024"
+  - year: 2018
+    position: "Teaching Assistant (Instructor)"
+    name: "Neural Networks"
+    details: "Taught Deep Learning for EECS graduate students, Aeronautics Institute of Technology (ITA)"
+    semester: "Fa2018"
+    short: "CT-221"
 #   - semester: Su2020, Fa2020
 #     name: Introduction to Artificial Intelligence
 #     short: UCB CS188
@@ -243,6 +275,9 @@ skills:
 #   group_by_year: False
 
 talks:
+  - year: June 2025
+    location: University of Oxford
+    title: (Invited Talk) Deep Bayesian Active Learning for Preference Modeling in Large Language Models
   - year: June 2022
     location: WhiRL Reading Group at Oxford
     title: (Invited Talk) Transformers are Meta-Reinforcement Learners
@@ -275,6 +310,9 @@ advising:
     name: "Samuel Dower"
     details: "(MSc Student `25) - Uncertainty-Aware Reward Modeling with STARC Metrics"
     url: https://www.linkedin.com/in/samuel-dower-128702234/
+  - year: 2026
+    name: "Linus Filbry"
+    details: "(MSc Student `26) - Bayesian Experimental Design with LLMs via In-Context Learning"
 
 honors:
   - title: "\\href{https://software.intel.com/en-us/ai-academy/ambassadors}{Intel AI Student Ambassador}"

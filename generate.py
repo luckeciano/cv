@@ -14,7 +14,6 @@ import re
 import yaml
 
 import requests
-from bs4 import BeautifulSoup
 
 import shelve
 
@@ -23,6 +22,9 @@ from bibtexparser.bparser import BibTexParser
 from datetime import date
 from itertools import groupby
 from jinja2 import Environment, FileSystemLoader
+
+# Publications from this year and earlier are grouped under one heading.
+PUB_YEAR_GROUP_CUTOFF = 2021
 
 # TODO: Could really be cleaned up
 def get_pub_md(context, config):
@@ -86,7 +88,7 @@ def get_pub_md(context, config):
         title = title.replace("\n", " ")
 
         assert('_venue' in pub and 'year' in pub)
-        yearVenue = "{} {}".format(pub['_venue'], pub['year'])
+        yearVenue = "{}, {}".format(pub['_venue'], pub['year'])
 
         highlight = 'selected' in pub
         # if highlight:
@@ -209,26 +211,17 @@ def get_pub_md(context, config):
 
         details = ''
         gidx = 1
-        for year, year_pubs in groupby(pubs, lambda pub: pub['year_int']):
-            print_year = year >= 2015
-
-            if print_year:
-                year_str = str(year)
-                if year == 2015:
-                    year_str = "2015 and earlier"
-
-                details += f'<h2>{year_str}</h2>\n'
-                details += '<table class="table table-hover">\n'
+        cutoff = PUB_YEAR_GROUP_CUTOFF
+        for year, year_pubs in groupby(pubs, lambda pub: max(pub['year_int'], cutoff)):
+            year_str = str(year) if year > cutoff else f"{cutoff} and earlier"
+            details += f'<h2>{year_str}</h2>\n'
+            details += '<table class="table table-hover">\n'
 
             for i, pub in enumerate(year_pubs):
                 details += _get_pub_str(
                     pub, '', gidx, includeImage=include_image) + sep
                 gidx += 1
 
-            if print_year and year > 2015:
-                details += '</table>\n'
-
-        if not print_year:
             details += '</table>\n'
 
     else:
@@ -291,7 +284,7 @@ def get_pub_latex(context, config):
             title = r"\href{{{}}}{{{}}} ".format(pub['link'], title)
 
         assert('_venue' in pub and 'year' in pub)
-        yearVenue = "{} {}".format(pub['_venue'], pub['year'])
+        yearVenue = "{}, {}".format(pub['_venue'], pub['year'])
 
         links = []
         for base in ['code', 'slides', 'talk']:
@@ -345,13 +338,10 @@ def get_pub_latex(context, config):
 
         details = ''
         gidx = 1
-        for year, year_pubs in groupby(pubs, lambda pub: pub['year_int']):
-            print_year = year >= 2015
-            if print_year:
-                year_str = str(year)
-                if year == 2015:
-                    year_str = "2015 and earlier"
-                details += rf'\subsection{{{year_str}}}' + '\n'
+        cutoff = PUB_YEAR_GROUP_CUTOFF
+        for year, year_pubs in groupby(pubs, lambda pub: max(pub['year_int'], cutoff)):
+            year_str = str(year) if year > cutoff else f"{cutoff} and earlier"
+            details += rf'\subsection{{{year_str}}}' + '\n'
 
             for i, pub in enumerate(year_pubs):
                 details += _get_pub_str(pub, '', gidx) + sep
@@ -366,7 +356,7 @@ def get_pub_latex(context, config):
 
 
 def add_repo_data(context, config):
-    repo_htmls = shelve.open('repo_htmls.shelf')
+    repo_info = shelve.open('repo_info.shelf')
 
 
     for item in config:
@@ -378,18 +368,19 @@ def add_repo_data(context, config):
         if 'name' not in item:
             item['name'] = short_name
 
-        # Scrape the repo HTML instead of using the GitHub API
-        # to avoid being rate-limited (sorry), and be nice by
-        # caching to disk.
-        if short_name not in repo_htmls:
-            r = requests.get(item['repo_url'])
-            repo_htmls[short_name] = r.content
-        soup = BeautifulSoup(repo_htmls[short_name], 'html.parser')
+        # Query the GitHub API and cache the response on disk to stay
+        # well under the unauthenticated rate limit. Delete the
+        # repo_info.shelf.* files to refresh the star counts.
+        if short_name not in repo_info:
+            r = requests.get(f'https://api.github.com/repos/{short_name}', timeout=30)
+            r.raise_for_status()
+            repo_info[short_name] = r.json()
+        info = repo_info[short_name]
 
-        item['stars'] = soup.find(class_="js-social-count").text.strip()
+        item['stars'] = info['stargazers_count']
 
         if 'desc' not in item:
-            item['desc'] = soup.find('p', class_='f4 mt-3').text.strip()
+            item['desc'] = (info.get('description') or '').strip()
     # import ipdb; ipdb.set_trace()
 
 
