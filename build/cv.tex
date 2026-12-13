@@ -355,15 +355,13 @@ Below are my representative publications, with those I am a primary author on
 
 \section{Relevant Technical Skills}
 \begin{tabular}{p{1in}p{5in}}
-    Core Skills & Artificial Intelligence (Deep Learning / Reinforcement Learning), Probablistic Modeling, Software Engineering, Optimization, Robotics
+    Core Skills & Artificial Intelligence (Deep Learning / Reinforcement Learning), Probabilistic Modeling, Software Engineering, Optimization, Robotics
  \\
     Research Areas & Reinforcement Learning, Probabilistic Modeling, LLMs
  \\
-    Programming & Python, C/C++; C\# (.NET), Bash, SQL, Java, MATLAB
+    Programming & Python, C/C++, Bash, SQL
  \\
-    Frameworks & Pytorch, TF/Keras, numpy/matplotlib/pandas/sklearn/huggingface, Azure/AWS/GCP, Kubernetes
- \\
-    OS & Linux, Windows, MacOS
+    Frameworks & PyTorch (FSDP2), TF/Keras, Hugging Face (Transformers, TRL, Datasets), vLLM, Prime-RL, verifiers, torchtitan, DeepSpeed, FlashAttention, W\&B, numpy/pandas/sklearn, Slurm, Azure/AWS/GCP, Kubernetes
  \\
 \end{tabular}
 
@@ -398,43 +396,33 @@ Below are my representative publications, with those I am a primary author on
         Advanced Machine Learning Course - Reinforcement Learning Module
         (AML),
         Lecturer
-            \, {\scriptsize
-            \textit{\color{gray}{EPSRC CDT in Healthcare Data Science, University of Oxford (PhD level)}}
-          }
         \hfill
         Wi2026 \\
+            {\scriptsize \textit{\color{gray}{EPSRC CDT in Healthcare Data Science, University of Oxford (PhD level)}}} \\[1mm]
         Uncertainty in Deep Learning
         (UDL),
         Lecturer
-            \, {\scriptsize
-            \textit{\color{gray}{5 hours of lectures in this postgraduate course, Department of Computer Science, University of Oxford}}
-          }
         \hfill
         Fa2025 \\
+            {\scriptsize \textit{\color{gray}{5 hours of lectures in this postgraduate course, Department of Computer Science, University of Oxford}}} \\[1mm]
         Uncertainty in Deep Learning
         (UDL),
         Teaching Assistant
-            \, {\scriptsize
-            \textit{\color{gray}{University of Oxford}}
-          }
         \hfill
         Wi2025 \\
+            {\scriptsize \textit{\color{gray}{University of Oxford}}} \\[1mm]
         Machine Learning
         (ML),
         Teaching Assistant
-            \, {\scriptsize
-            \textit{\color{gray}{University of Oxford}}
-          }
         \hfill
         Fa2024 \\
+            {\scriptsize \textit{\color{gray}{University of Oxford}}} \\[1mm]
         Neural Networks
         (CT-221),
         Teaching Assistant (Instructor)
-            \, {\scriptsize
-            \textit{\color{gray}{Taught Deep Learning for EECS graduate students, Aeronautics Institute of Technology (ITA)}}
-          }
         \hfill
         Fa2018 \\
+            {\scriptsize \textit{\color{gray}{Taught Deep Learning for EECS graduate students, Aeronautics Institute of Technology (ITA)}}} \\[1mm]
 
 
 \section{Peer Review}
@@ -454,125 +442,30 @@ Below are my representative publications, with those I am a primary author on
 % \end{tabular}
 
 
-\section{Invited Talks}
-% \begin{tabular}{p{0.5in}p{5in}}
-      University of Oxford
-  \hfill June 2025 \\
-   {\scriptsize
-        \textit{\color{gray}{(Invited Talk) Deep Bayesian Active Learning for Preference Modeling in Large Language Models}}
-      } \vspace{3mm}
- \\
-      WhiRL Reading Group at Oxford
-  \hfill June 2022 \\
-   {\scriptsize
-        \textit{\color{gray}{(Invited Talk) Transformers are Meta-Reinforcement Learners}}
-      } \vspace{3mm}
- \\
-      Microsoft Research
-      \,\, {\scriptsize
-        \color{gray}{(\href{https://docs.google.com/presentation/d/1OH8RdJIf_wJknRjTsjXtOMGydcF8BjYbqXROFdtF7PQ/edit?usp=sharing}{Slides})}
-      }
-  \hfill June 2022 \\
-   {\scriptsize
-        \textit{\color{gray}{(Reading Group) Transformers are Meta-Reinforcement Learners}}
-      } \vspace{3mm}
- \\
-      Microsoft
-      \,\, {\scriptsize
-        \color{gray}{(\href{https://docs.google.com/presentation/d/15s0tGmfjjfjU2oiQL0ql3pr4SBbjbrXt1gFMfAhXVV4/edit?usp=sharing}{Slides})}
-      }
-  \hfill February 2022 \\
-   {\scriptsize
-        \textit{\color{gray}{(Invited Talk) PulseRL: Enabling Offline Reinforcement Learning for Digital Marketing Systems via Conservative Q-Learning}}
-      } \vspace{3mm}
- \\
-      \href{https://youtu.be/Ycggd_Bg6nY}{Deep Learning Brazil Summer School}
-      \,\, {\scriptsize
-        \color{gray}{}
-      }
-  \hfill Feb 2018 \\
-   {\scriptsize
-        \textit{\color{gray}{Introduction to Deep Reinforcement Learning}}
-      } \vspace{3mm}
- \\
-% \end{tabular}
-
-
 \section{Repositories}
 % \begin{tabular}{p{0.5in}p{5in}}
+    \href{https://github.com/luckeciano/stable-pg-llm}{luckeciano/stable-pg-llm} | $\bigstar$4 |
+    \emph{Stabilizing Policy Gradients for Sample-Efficient Reinforcement Learning in LLM Reasoning (ICLR 2026)} \hfill
+    2026 \par
+    \href{https://github.com/luckeciano/TD-VCL}{luckeciano/TD-VCL} | $\bigstar$4 |
+    \emph{Temporal-Difference Variational Continual Learning (NeurIPS 2025)} \hfill
+    2025 \par
     \href{https://github.com/luckeciano/BAL-PM}{luckeciano/BAL-PM} | $\bigstar$7 |
-    \emph{Deep Bayesian Active Learning for Preference Modeling in Large Language Models} \hfill
+    \emph{Deep Bayesian Active Learning for Preference Modeling in Large Language Models (NeurIPS 2024)} \hfill
     2024 \par
     \href{https://github.com/luckeciano/transformers-metarl}{luckeciano/transformers-metarl} | $\bigstar$69 |
     \emph{Transformers are Meta-Reinforcement Learners (ICML 2022)} \hfill
     2022 \par
     \href{https://github.com/dlb-rl/pulse-rl}{dlb-rl/pulse-rl} | $\bigstar$8 |
-    \emph{PulseRL -- Enabling Offline Reinforcement Learning for Digital Marketing Systems via Conservative Q-Learning.} \hfill
+    \emph{PulseRL -- Enabling Offline Reinforcement Learning for Digital Marketing Systems via Conservative Q-Learning} \hfill
     2021 \par
     \href{https://github.com/deeplearningbrasil/mars-gym}{deeplearningbrasil/mars-gym} | $\bigstar$50 |
-    \emph{MARS-Gym -- a benchmark framework for modeling, training, and evaluating RL-based recommender systems for marketplaces.} \hfill
+    \emph{MARS-Gym -- a benchmark framework for modeling, training, and evaluating RL-based recommender systems for marketplaces} \hfill
     2020 \par
     \href{https://github.com/marlesson/meta-bandit-selector}{marlesson/meta-bandit-selector} | $\bigstar$9 |
     \emph{Contextual Meta-Bandit for Recommender Systems Selection} \hfill
     2020 \par
 % \end{tabular}
-
-
-\section{Honors \& Awards}
-% \begin{itemize}
-  \href{https://software.intel.com/en-us/ai-academy/ambassadors}{Intel AI Student Ambassador} \hfill 2018 -- 2020
-    \par
-  Selected to attend to \href{https://khipu.ai/}{Khipu}: Latin American Meeting for AI \hfill 2019
-    \par
-  1st place at Data Science Challenge at EEF (Kaggle's Competition) \hfill 2019
-    \par
-  4th place at the RoboCup 3D Soccer Simulation Scientific Challenge (Sydney, Australia) \hfill 2019
-    \par
-  2nd place in the Soccer 3D Simulation League in the Latin America Robot Competition \hfill 2015, 2016, 2017, 2018
-    \par
-  6th, 9th, and 7th in the RoboCup 3D Soccer Simulation League \hfill 2016, 2017, 2019
-    \par
-  1st place Microsoft Code Competition at ITA \hfill 2017
-    \par
-  2nd Place Quero Education Hackathon for \href{https://github.com/mknarciso/lassie}{Lassie, the Learning Assistant} \hfill 2017
-    \par
-  3rd Place at Quero Education Hackathon for \href{https://github.com/AcademiaBarbaNegra}{Ahoy!} \hfill 2016
-    \par
-  Scientific Competitions in High School \hfill 2011 -- 2013
-    \\ {\scriptsize \color{gray}{Physics (5 medals), Chemistry (8 medals), Astronomy (2 medals)
-} \par}
-% \end{itemize}
-
-
-\section{Other Academic and Research Experiences}
-% \vspace{-2mm}
-% \begin{itemize}
-    % \item 
-    \textbf{ITAndroids (ITA Robotics Research Lab)}
-    \hfill 2015 -- 2019 \par
-    \begin{itemize}
-\item[\textbullet]{Worked on Soccer 3D strategy. Worked on build up the C++ base code team in the first year. Developed algorithms to Path Planning, Robot`s Active Vision and Positioning/Marking System.}
-\item[\textbullet]{Taught fresh students in Software Engineering}
-\item[\textbullet]{Developed humanoid robot skills for RoboCup 3D Soccer Simulation environment, using Deep Reinforcement Learning, Imitation Learning, Meta-Learning and Evolution Strategies}
-    \end{itemize}
-  \vspace{3mm}
-    % \item 
-    \textbf{Software Engineering Research Group (ITA)}
-    \hfill 2017 \par
-    \begin{itemize}
-\item[\textbullet]{Worked using Deep Learning for Facial Recognition in Biometric systems, replacing an Eigenfaces` solution with CNNs, improving Identification Rate from 40\% to 90\%}
-\item[\textbullet]{Worked in feature engineering for credit card anti-fraud systems}
-    \end{itemize}
-  \vspace{3mm}
-    % \item 
-    \textbf{Undergraduate Research at Software Engineering Research Group (ITA)}
-    \hfill 2014 -- 2016 \par
-    \begin{itemize}
-\item[\textbullet]{Worked on Software Engineering research for agile methodologies.}
-    \end{itemize}
-  \vspace{3mm}
-% \end{itemize}
-\vspace{-3mm}
 
 
 

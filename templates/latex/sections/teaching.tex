@@ -5,12 +5,10 @@
         << item.name >>
         (<< item.short >>),
         << item.position >>
-        ~< if item.details >~
-            \, {\scriptsize
-            \textit{\color{gray}{<< item.details >>}}
-          }
-        ~< endif >~
         \hfill
         << item.semester>> \\
+        ~< if item.details >~
+            {\scriptsize \textit{\color{gray}{<< item.details >>}}} \\[1mm]
+        ~< endif >~
     ~< endfor >~
 ~< endblock body >~

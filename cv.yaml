@@ -34,11 +34,12 @@ order:
   - [service, Professional Activities]
   - [teaching, Teaching]
   - [reviewing, Peer Review]
-  - [talks, Invited Talks]
   - [repos, Repositories]
-  - [honors, Honors \& Awards]
+  # Hidden from the PDF for now; data kept below.
+  # - [talks, Invited Talks]
+  # - [honors, Honors \& Awards]
   # - [NEWPAGE, NEWPAGE]
-  - [other, Other Academic and Research Experiences]
+  # - [other, Other Academic and Research Experiences]
   # - [extracur, Extracurriculars]
 
 about: '\vspace{18pt} \small{
@@ -92,18 +93,24 @@ service:
 
 
 repos:
+  - repo_url: https://github.com/luckeciano/stable-pg-llm
+    year: 2026
+    desc: Stabilizing Policy Gradients for Sample-Efficient Reinforcement Learning in LLM Reasoning (ICLR 2026)
+  - repo_url: https://github.com/luckeciano/TD-VCL
+    year: 2025
+    desc: Temporal-Difference Variational Continual Learning (NeurIPS 2025)
   - repo_url: https://github.com/luckeciano/BAL-PM
     year: 2024
-    desc: Deep Bayesian Active Learning for Preference Modeling in Large Language Models
+    desc: Deep Bayesian Active Learning for Preference Modeling in Large Language Models (NeurIPS 2024)
   - repo_url: https://github.com/luckeciano/transformers-metarl
     year: 2022
     desc: Transformers are Meta-Reinforcement Learners (ICML 2022)
   - repo_url: https://github.com/dlb-rl/pulse-rl
     year: 2021
-    desc: PulseRL -- Enabling Offline Reinforcement Learning for Digital Marketing Systems via Conservative Q-Learning.
+    desc: PulseRL -- Enabling Offline Reinforcement Learning for Digital Marketing Systems via Conservative Q-Learning
   - repo_url: https://github.com/deeplearningbrasil/mars-gym
     year: 2020
-    desc: MARS-Gym -- a benchmark framework for modeling, training, and evaluating RL-based recommender systems for marketplaces.
+    desc: MARS-Gym -- a benchmark framework for modeling, training, and evaluating RL-based recommender systems for marketplaces
   - repo_url: https://github.com/marlesson/meta-bandit-selector
     year: 2020
     desc: Contextual Meta-Bandit for Recommender Systems Selection
@@ -203,15 +210,15 @@ industry:
 
 skills:
   - title: Core Skills
-    details: Artificial Intelligence (Deep Learning / Reinforcement Learning), Probablistic Modeling, Software Engineering, Optimization, Robotics
+    details: Artificial Intelligence (Deep Learning / Reinforcement Learning), Probabilistic Modeling, Software Engineering, Optimization, Robotics
   - title: Research Areas
     details: Reinforcement Learning, Probabilistic Modeling, LLMs
   - title: Programming
-    details: "Python, C/C++; C\\# (.NET), Bash, SQL, Java, MATLAB"
+    details: "Python, C/C++, Bash, SQL"
   - title: Frameworks
-    details: Pytorch, TF/Keras, numpy/matplotlib/pandas/sklearn/huggingface, Azure/AWS/GCP, Kubernetes
-  - title: OS
-    details: Linux, Windows, MacOS
+    details: "PyTorch (FSDP2), TF/Keras, Hugging Face (Transformers, TRL, Datasets), vLLM, Prime-RL, verifiers, torchtitan, DeepSpeed, FlashAttention, W\\&B, numpy/pandas/sklearn, Slurm, Azure/AWS/GCP, Kubernetes"
+  # - title: OS
+  #   details: Linux, Windows, MacOS
 
 
 teaching:

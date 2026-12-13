@@ -342,7 +342,7 @@ Below are my representative publications, with those I am a primary author on
 <tr>
   <td class='col-md-2'>Core Skills</td>
   <td>
-Artificial Intelligence (Deep Learning / Reinforcement Learning), Probablistic Modeling, Software Engineering, Optimization, Robotics
+Artificial Intelligence (Deep Learning / Reinforcement Learning), Probabilistic Modeling, Software Engineering, Optimization, Robotics
   </td>
 </tr>
 <tr>
@@ -354,19 +354,13 @@ Reinforcement Learning, Probabilistic Modeling, LLMs
 <tr>
   <td class='col-md-2'>Programming</td>
   <td>
-Python, C/C++; C\# (.NET), Bash, SQL, Java, MATLAB
+Python, C/C++, Bash, SQL
   </td>
 </tr>
 <tr>
   <td class='col-md-2'>Frameworks</td>
   <td>
-Pytorch, TF/Keras, numpy/matplotlib/pandas/sklearn/huggingface, Azure/AWS/GCP, Kubernetes
-  </td>
-</tr>
-<tr>
-  <td class='col-md-2'>OS</td>
-  <td>
-Linux, Windows, MacOS
+PyTorch (FSDP2), TF/Keras, Hugging Face (Transformers, TRL, Datasets), vLLM, Prime-RL, verifiers, torchtitan, DeepSpeed, FlashAttention, W&B, numpy/pandas/sklearn, Slurm, Azure/AWS/GCP, Kubernetes
   </td>
 </tr>
 </table>
@@ -485,48 +479,35 @@ Linux, Windows, MacOS
 </table>
 
 
-## <i class="fa fa-chevron-right"></i> Invited Talks
-<table class="table table-hover">
-<tr>
-  <td>
-        University of Oxford
-  </td>
-  <td class='col-md-2' style='text-align:right;'>June 2025</td>
-</tr>
-<tr>
-  <td>
-        WhiRL Reading Group at Oxford
-  </td>
-  <td class='col-md-2' style='text-align:right;'>June 2022</td>
-</tr>
-<tr>
-  <td>
-        Microsoft Research
-  </td>
-  <td class='col-md-2' style='text-align:right;'>June 2022</td>
-</tr>
-<tr>
-  <td>
-        Microsoft
-  </td>
-  <td class='col-md-2' style='text-align:right;'>February 2022</td>
-</tr>
-<tr>
-  <td>
-        <a href="https://youtu.be/Ycggd_Bg6nY">Deep Learning Brazil Summer School</a>
-  </td>
-  <td class='col-md-2' style='text-align:right;'>Feb 2018</td>
-</tr>
-</table>
-
-
 ## <i class="fa fa-chevron-right"></i> Repositories
 <table class="table table-hover">
 <tr>
   <td>
+    <a href="https://github.com/luckeciano/stable-pg-llm">luckeciano/stable-pg-llm</a> |
+    <i class="fa fas fa-star"></i> 4 |
+    <em>Stabilizing Policy Gradients for Sample-Efficient Reinforcement Learning in LLM Reasoning (ICLR 2026)</em>
+    <!--  -->
+    <!--     luckeciano/stable-pg-llm  -->
+    <!--  -->
+  </td>
+  <td class='col-md-2' style='text-align:right;'>2026</td>
+</tr>
+<tr>
+  <td>
+    <a href="https://github.com/luckeciano/TD-VCL">luckeciano/TD-VCL</a> |
+    <i class="fa fas fa-star"></i> 4 |
+    <em>Temporal-Difference Variational Continual Learning (NeurIPS 2025)</em>
+    <!--  -->
+    <!--     luckeciano/TD-VCL  -->
+    <!--  -->
+  </td>
+  <td class='col-md-2' style='text-align:right;'>2025</td>
+</tr>
+<tr>
+  <td>
     <a href="https://github.com/luckeciano/BAL-PM">luckeciano/BAL-PM</a> |
     <i class="fa fas fa-star"></i> 7 |
-    <em>Deep Bayesian Active Learning for Preference Modeling in Large Language Models</em>
+    <em>Deep Bayesian Active Learning for Preference Modeling in Large Language Models (NeurIPS 2024)</em>
     <!--  -->
     <!--     luckeciano/BAL-PM  -->
     <!--  -->
@@ -548,7 +529,7 @@ Linux, Windows, MacOS
   <td>
     <a href="https://github.com/dlb-rl/pulse-rl">dlb-rl/pulse-rl</a> |
     <i class="fa fas fa-star"></i> 8 |
-    <em>PulseRL - Enabling Offline Reinforcement Learning for Digital Marketing Systems via Conservative Q-Learning.</em>
+    <em>PulseRL - Enabling Offline Reinforcement Learning for Digital Marketing Systems via Conservative Q-Learning</em>
     <!--  -->
     <!--     dlb-rl/pulse-rl  -->
     <!--  -->
@@ -559,7 +540,7 @@ Linux, Windows, MacOS
   <td>
     <a href="https://github.com/deeplearningbrasil/mars-gym">deeplearningbrasil/mars-gym</a> |
     <i class="fa fas fa-star"></i> 50 |
-    <em>MARS-Gym - a benchmark framework for modeling, training, and evaluating RL-based recommender systems for marketplaces.</em>
+    <em>MARS-Gym - a benchmark framework for modeling, training, and evaluating RL-based recommender systems for marketplaces</em>
     <!--  -->
     <!--     deeplearningbrasil/mars-gym  -->
     <!--  -->
@@ -577,110 +558,4 @@ Linux, Windows, MacOS
   </td>
   <td class='col-md-2' style='text-align:right;'>2020</td>
 </tr>
-</table>
-
-
-## <i class="fa fa-chevron-right"></i> Honors & Awards
-<table class="table table-hover">
-<tr>
-  <td>
-    <a href="https://software.intel.com/en-us/ai-academy/ambassadors" target="_blank">Intel AI Student Ambassador</a>
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2018 - 2020</td>
-</tr>
-<tr>
-  <td>
-    Selected to attend to <a href="https://khipu.ai/" target="_blank">Khipu</a>: Latin American Meeting for AI
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2019</td>
-</tr>
-<tr>
-  <td>
-    1st place at Data Science Challenge at EEF (Kaggle's Competition)
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2019</td>
-</tr>
-<tr>
-  <td>
-    4th place at the RoboCup 3D Soccer Simulation Scientific Challenge (Sydney, Australia)
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2019</td>
-</tr>
-<tr>
-  <td>
-    2nd place in the Soccer 3D Simulation League in the Latin America Robot Competition
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2015, 2016, 2017, 2018</td>
-</tr>
-<tr>
-  <td>
-    6th, 9th, and 7th in the RoboCup 3D Soccer Simulation League
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2016, 2017, 2019</td>
-</tr>
-<tr>
-  <td>
-    1st place Microsoft Code Competition at ITA
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2017</td>
-</tr>
-<tr>
-  <td>
-    2nd Place Quero Education Hackathon for <a href="https://github.com/mknarciso/lassie" target="_blank">Lassie, the Learning Assistant</a>
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2017</td>
-</tr>
-<tr>
-  <td>
-    3rd Place at Quero Education Hackathon for <a href="https://github.com/AcademiaBarbaNegra" target="_blank">Ahoy!</a>
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2016</td>
-</tr>
-<tr>
-  <td>
-    Scientific Competitions in High School
-    <br><p style="color:grey;font-size:1.2rem">Physics (5 medals), Chemistry (8 medals), Astronomy (2 medals)
-</p>
-  </td>
-  <td class='col-md-2' style='text-align:right;'>2011 - 2013</td>
-</tr>
-</table>
-
-
-## <i class="fa fa-chevron-right"></i> Other Academic and Research Experiences
-
-<table class="table table-hover">
-  <tr>
-    <td>
-      <strong></strong>, 
-      <br>
-        <p style='margin-top:-1em;margin-bottom:0em' markdown='1'>
-        <br> Worked on Soccer 3D strategy. Worked on build up the C++ base code team in the first year. Developed algorithms to Path Planning, Robot`s Active Vision and Positioning/Marking System.
-        <br> Taught fresh students in Software Engineering
-        <br> Developed humanoid robot skills for RoboCup 3D Soccer Simulation environment, using Deep Reinforcement Learning, Imitation Learning, Meta-Learning and Evolution Strategies
-        </p>
-    </td>
-    <td class="col-md-2" style='text-align:right;'>2015 - 2019</td>
-  </tr>
-  <tr>
-    <td>
-      <strong></strong>, 
-      <br>
-        <p style='margin-top:-1em;margin-bottom:0em' markdown='1'>
-        <br> Worked using Deep Learning for Facial Recognition in Biometric systems, replacing an Eigenfaces` solution with CNNs, improving Identification Rate from 40% to 90%
-        <br> Worked in feature engineering for credit card anti-fraud systems
-        </p>
-    </td>
-    <td class="col-md-2" style='text-align:right;'>2017</td>
-  </tr>
-  <tr>
-    <td>
-      <strong></strong>, 
-      <br>
-        <p style='margin-top:-1em;margin-bottom:0em' markdown='1'>
-        <br> Worked on Software Engineering research for agile methodologies.
-        </p>
-    </td>
-    <td class="col-md-2" style='text-align:right;'>2014 - 2016</td>
-  </tr>
 </table>
